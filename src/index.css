@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+*:focus-visible {
+  outline: 2px solid #f472b6;
+  outline-offset: 2px;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
